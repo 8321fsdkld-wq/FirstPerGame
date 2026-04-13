@@ -1,0 +1,78 @@
+# Visual Studio / Rider / VSCode
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+*.uprojectdirs
+*.VC.db
+*.VC.opendb
+
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Build files
+Build/*
+
+# Keep Android keystore files if needed
+# !Build/Android/*.keystore
+
+# Ignore packaged builds
+PackagedBuilds/
+
+# Logs and crash dumps
+*.log
+*.dmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# JetBrains Rider
+.idea/
+
+# Visual Assist / ReSharper
+*.ncb
+*.opendb
+*.aps
+*.sdf
+*.cachefile
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ignore autosaves and backups
+Saved/Autosaves/
+Saved/Backup/
+Saved/Logs/
+Saved/Crashes/
+Saved/Temp/
+
+# Ignore generated project files
+*.xcodeproj
+*.xcworkspace
+
+# Optional: ignore plugin intermediate/build binaries
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# But keep plugin source and config
+!Plugins/*/Source/
+!Plugins/*/Config/
+!Plugins/*/*.uplugin
